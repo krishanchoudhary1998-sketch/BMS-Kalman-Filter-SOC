@@ -145,5 +145,3 @@ battery-bms-soc-estimation/
 5. Inspect `SOC_est` vs `SOC_true` in the workspace
 
 ---
-
-## 👤 Author
